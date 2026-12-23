@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/estrada6189/phone-at-3pct-line/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/estrada6189/phone-at-3pct-line/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-## The entry
+## The entry (129 characters, verified)
 
 > I'm at 3%: tell the charger in your left coat pocket I died brave, and hide the 2:47 a.m. screenshots before Mom asks about Alex.
 

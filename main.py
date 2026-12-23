@@ -1,6 +1,9 @@
-"""Your Phone at 3%: one-line comedy entry (draft).
+"""Your Phone at 3%: one-line comedy entry.
 
-Candidates drafted specificity-first; see README for pairwise selection.
+Specificity-first winner (see README for the 10 candidates and pairwise
+rounds): the receipt is the charger in the left coat pocket and the
+2:47 a.m. screenshots; the escalation is Mom asking about Alex. The line
+is 129 characters, inside the 1-140 gate.
 """
 
 import os
